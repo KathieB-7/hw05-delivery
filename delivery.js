@@ -13,7 +13,6 @@ const deliveryFee = 3 + 0.5 * distanceKm;
 
 // decision
 let isFreeDelivery;
-// decision
 if (isMember || orderTotal >= 50) {
   isFreeDelivery = true;
 } else {
